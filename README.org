@@ -17,7 +17,7 @@ It registers a virtual filesystem via ~file-name-handler-alist~ that translates 
 
 ** Videos
 
-- Emacs Conf 2026 [[https://www.youtube.com/watch?v=BDn8ak-8yIs][demo]]
+- Emacs Conf 2026 [[https://emacsconf.org/2026/talks/remoto/][demo]]
 
 - First time [[https://youtu.be/YV1kyVE6SvU][announcement]] of the package at [[https://www.meetup.com/emacsatx/][Emacs Central Meetup]] of July 2026.
 
